@@ -1,3 +1,33 @@
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: fnt
+  binnames:
+    - fnt
+  visiblename: fnt
+  version: 1.9.2
+  origversion: 1.9.2-1
+  status: newest
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - christopher@bocki.com
+    - tar@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: fnt
+  binnames:
+    - fnt
+  visiblename: fnt
+  version: 1.9.2
+  origversion: 1.9.2-1
+  status: newest
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - christopher@bocki.com
+    - tar@debian.org
+  categories:
+    - misc
 - repo: aur
   srcname: fnt
   binname: fnt
@@ -54,21 +84,6 @@
     - tar@debian.org
   categories:
     - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: fnt
-  binnames:
-    - fnt
-  visiblename: fnt
-  version: 1.9.2
-  origversion: 1.9.2-1
-  status: newest
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - christopher@bocki.com
-    - tar@debian.org
-  categories:
-    - misc
 - repo: deepin_25
   subrepo: community
   srcname: fnt
@@ -78,21 +93,6 @@
   version: "1.9"
   origversion: 1.9-1
   status: outdated
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - christopher@bocki.com
-    - tar@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: fnt
-  binnames:
-    - fnt
-  visiblename: fnt
-  version: 1.9.2
-  origversion: 1.9.2-1
-  status: newest
   maintainers:
     - debian-fonts@lists.debian.org
     - christopher@bocki.com
@@ -335,3 +335,15 @@
     - tar@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: fnt
+  binname: fnt
+  visiblename: fnt
+  version: 1.9.2
+  origversion: 1.9.2-2
+  status: newest
+  summary: The missing font manager for Linux
+  maintainers:
+    - mdrv@aur
+  licenses:
+    - MIT
