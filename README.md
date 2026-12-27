@@ -45,25 +45,12 @@ Total: **605** lines of code across **4** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-27 | 1 | 1 | 0 | 2 | 1 | 2 |
-| last180d | 2026-06-29 | 1 | 2 | 0 | 2 | 1 | 3 |
-| 360d | 2025-12-31 | 2 | 3 | 0 | 5 | 2 | 9 |
-| last720d | 2025-01-05 | 3 | 12 | 0 | 7 | 3 | 53 |
-
-## Distribution status
-
-Reported by **25** distros on [repology.org](https://repology.org/project/fnt). **11** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.9.2` | ✅ latest |
-| Debian 14 | `1.9.2` | ✅ latest |
-| Debian 13 | `1.9` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.9` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.5` | ⚠️ outdated |
-| Homebrew | `1.9.2` | ✅ latest |
+| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-28 | 1 | 1 | 0 | 2 | 1 | 2 |
+| last180d | 2026-06-30 | 1 | 2 | 0 | 2 | 1 | 3 |
+| 360d | 2026-01-01 | 2 | 3 | 0 | 5 | 2 | 5 |
+| last720d | 2025-01-06 | 3 | 12 | 0 | 7 | 3 | 53 |
 
 ## Improve this data
 
@@ -74,4 +61,4 @@ Install metadata for fnt lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:36:53Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:31:42Z._
