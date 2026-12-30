@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/alexmyczko/fnt/releases/418676196",
-  "assets_url": "https://api.github.com/repos/alexmyczko/fnt/releases/418676196/assets",
-  "upload_url": "https://uploads.github.com/repos/alexmyczko/fnt/releases/418676196/assets{?name,label}",
-  "html_url": "https://github.com/alexmyczko/fnt/releases/tag/1.9.2",
-  "id": 418676196,
+  "url": "https://api.github.com/repos/alexmyczko/fnt/releases/503087703",
+  "assets_url": "https://api.github.com/repos/alexmyczko/fnt/releases/503087703/assets",
+  "upload_url": "https://uploads.github.com/repos/alexmyczko/fnt/releases/503087703/assets{?name,label}",
+  "html_url": "https://github.com/alexmyczko/fnt/releases/tag/2.0",
+  "id": 503087703,
   "author": {
     "login": "alexmyczko",
     "id": 21078693,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOE_-3MM4Y9H3k",
-  "tag_name": "1.9.2",
+  "node_id": "RE_kwDOE_-3MM4d_IJX",
+  "tag_name": "2.0",
   "target_commitish": "main",
   "name": "",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-09-25T13:57:48Z",
-  "updated_at": "2026-10-20T17:28:41Z",
-  "published_at": "2026-10-20T17:28:41Z",
+  "created_at": "2026-12-29T22:01:38Z",
+  "updated_at": "2026-12-29T22:02:15Z",
+  "published_at": "2026-12-29T22:02:15Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/alexmyczko/fnt/tarball/1.9.2",
-  "zipball_url": "https://api.github.com/repos/alexmyczko/fnt/zipball/1.9.2",
+  "tarball_url": "https://api.github.com/repos/alexmyczko/fnt/tarball/2.0",
+  "zipball_url": "https://api.github.com/repos/alexmyczko/fnt/zipball/2.0",
   "body": ""
 }
