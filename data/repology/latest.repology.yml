@@ -1,39 +1,9 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: fnt
-  binnames:
-    - fnt
-  visiblename: fnt
-  version: 1.9.2
-  origversion: 1.9.2-1
-  status: newest
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - christopher@bocki.com
-    - tar@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: fnt
-  binnames:
-    - fnt
-  visiblename: fnt
-  version: 1.9.2
-  origversion: 1.9.2-1
-  status: newest
-  maintainers:
-    - debian-fonts@lists.debian.org
-    - christopher@bocki.com
-    - tar@debian.org
-  categories:
-    - misc
 - repo: aur
   srcname: fnt
   binname: fnt
   visiblename: fnt
-  version: 1.9.2
-  origversion: 1.9.2-2
+  version: "2.0"
+  origversion: 2.0-1
   status: newest
   summary: The missing font manager for Linux
   maintainers:
@@ -77,7 +47,22 @@
   visiblename: fnt
   version: 1.9.2
   origversion: 1.9.2-1
-  status: newest
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - christopher@bocki.com
+    - tar@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: fnt
+  binnames:
+    - fnt
+  visiblename: fnt
+  version: 1.9.2
+  origversion: 1.9.2-1
+  status: outdated
   maintainers:
     - debian-fonts@lists.debian.org
     - christopher@bocki.com
@@ -99,13 +84,28 @@
     - tar@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: fnt
+  binnames:
+    - fnt
+  visiblename: fnt
+  version: 1.9.2
+  origversion: 1.9.2-1
+  status: outdated
+  maintainers:
+    - debian-fonts@lists.debian.org
+    - christopher@bocki.com
+    - tar@debian.org
+  categories:
+    - misc
 - repo: freebsd
   srcname: x11-fonts/fnt
   binname: fnt
   visiblename: x11-fonts/fnt
   version: 1.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Missing font manager for UNIX
   maintainers:
     - nxjoseph@freebsd.org
@@ -116,7 +116,7 @@
   visiblename: fnt
   version: 1.9.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Apt for fonts, the missing font manager for macOS/linux
 - repo: kali_rolling
   subrepo: main
@@ -126,7 +126,7 @@
   visiblename: fnt
   version: 1.9.2
   origversion: 1.9.2-1
-  status: newest
+  status: outdated
   maintainers:
     - debian-fonts@lists.debian.org
     - christopher@bocki.com
@@ -215,7 +215,7 @@
   visiblename: fnt
   version: 1.9.2
   origversion: 1.9.2-1
-  status: newest
+  status: outdated
   maintainers:
     - debian-fonts@lists.debian.org
     - christopher@bocki.com
@@ -227,7 +227,7 @@
   visiblename: system/fnt
   version: 1.9.2
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - vijaymarcel@outlook.com
   categories:
@@ -328,7 +328,7 @@
   visiblename: fnt
   version: 1.9.2
   origversion: 1.9.2-1
-  status: newest
+  status: outdated
   maintainers:
     - debian-fonts@lists.debian.org
     - christopher@bocki.com
@@ -341,7 +341,7 @@
   visiblename: fnt
   version: 1.9.2
   origversion: 1.9.2-2
-  status: newest
+  status: outdated
   summary: The missing font manager for Linux
   maintainers:
     - mdrv@aur
